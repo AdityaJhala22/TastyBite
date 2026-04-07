@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Checkout - TastyBite</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo-area">
+<img src="images/logo.jpeg" class="logo">
+<h1>TastyBite</h1>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+<a href="about.html">About</a>
+<a href="login.html">Login</a>
+</nav>
+
+</header>
+
+<section class="checkout">
+
+<h2>Checkout</h2>
+
+<form onsubmit="placeOrder(event)">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<textarea placeholder="Delivery Address" required></textarea>
+
+<select required>
+<option value="">Payment Method</option>
+<option>Cash on Delivery</option>
+<option>UPI</option>
+</select>
+
+<button type="submit">Place Order</button>
+
+</form>
+
+</section>
+
+<script>
+
+function placeOrder(event){
+
+event.preventDefault();
+
+alert("Order placed successfully!");
+
+localStorage.removeItem("cart");
+
+window.location.href="index.html";
+
+}
+
+</script>
+
+</body>
+</html>
